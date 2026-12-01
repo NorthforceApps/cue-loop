@@ -60,6 +60,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "好きな間隔で繰り返すcue loop（秒、分、時間）",
     "やさしい音、軽いバイブ、短い画面フラッシュ",
@@ -70,79 +76,6 @@
     "Weekly Free Dayで週1日すべてのPro機能を開放",
     "カスタム音と音声ファイル（Pro）",
     "オフライン優先、アカウント不要、広告なし"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "ja",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "CueLoopは習慣トラッカーですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "初期設定では違います。CueLoopはまず繰り返しリマインダーと合図のアプリで、グラフ、SNSフィード、重いルーティン管理ではなく、時間どおりのやさしい合図に集中しています。振り返りたい方は「振り返り」をオンにして「できた／できなかった」を記録し、月カレンダーを見られます。Cueごとに連続記録もオンにできます。どちらも任意で、データは端末内に残ります。 アクティビティをオンにした合図は、やった内容（エクササイズごとの回数や秒数）を静かに記録し、週の目標も任意で設定できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "水分補給、姿勢、目の休憩を知らせられますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。習慣ごとにcue loopを作り、間隔と有効時間を設定すると、やさしい音、軽いバイブ、画面フラッシュで知らせます。水分補給、姿勢、20-20-20の目の休憩は特に人気の使い方です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wear OS、Garmin、Fitbitのウォッチで使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。Wear OSウォッチ（Pixel Watch、Galaxy Watchなど）では、合図が通知として手首にミラーされます。Garmin、Fitbit、Amazfitなどスマホの通知を表示するウォッチは、それぞれのスマホアプリ経由で受け取ります。CueLoopで「Cueをウォッチに送る」をオンにし、そのアプリの通知設定でCueLoopを許可してください。ウォッチ用アプリのインストールは不要です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoopは短いエクササイズを提案できますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。合図のアクティビティをオンにすると、鳴るたびに画像つきの短いエクササイズを表示します — スクワット、プッシュアップ、ランジ、かかと上げ、プランク、ウォールシット、足踏み。やさしいからアスリートまで6段階の強度で、合図ごとに1つずつ交代します。「完了」「交換」「スキップ」「あとで」をタップ。「完了」は保存され、振り返りでエクササイズごとの週・月・年の合計を見られます。7日間のウェルカム期間やWeekly Free Dayにお試しください。CueLoop Proなら毎日使えます。ジムのトレーニングではなく、座りっぱなしの合間に体を動かすためのものです。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "合図は時間どおり届きますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "CueLoopはAndroidの正確なアラームとフォアグラウンドサービスを使い、合図がずれにくいようにします。一部の端末では、通知、正確なアラーム権限（Android 12+）、バッテリー最適化の除外が必要です。CueLoopはその設定へ案内します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "アカウントは必要ですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "いいえ。CueLoopはオフライン優先です。リマインダー機能にアカウント作成やクラウド同期は不要で、プライバシーに配慮した利用状況の分析は、名前、メールアドレス、リマインダーの内容と結び付けられることはありません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoopはサブスクですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "いいえ。最初の7日間はすべて使え、その後も1つの合図とすべてが解放されるWeekly Free Dayで無料のまま使えます。一度きりのCueLoop Proで、複数の合図の同時実行、毎日のエクササイズカード、すべてのサウンド、自分の音声が使えるようになります。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "やさしいPomodoroやインターバルタイマーとして使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。集中と休憩の間隔を設定すると、強いアラームやロックアウトではなく、柔らかい合図で知らせます。厳しい生産性タイマーより落ち着いた代替になります。"
-      }
-    }
   ]
 }
 </script>
@@ -369,8 +302,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/cue-loop/app.js"></script>

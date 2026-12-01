@@ -60,6 +60,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "Boucles de rappel récurrentes au rythme de votre choix (secondes, minutes, heures)",
     "Rappels par son doux, légère vibration ou bref flash d’écran",
@@ -70,79 +76,6 @@
     "Weekly Free Day débloque toutes les fonctions Pro un jour par semaine",
     "Sons personnalisés et fichiers audio (Pro)",
     "Hors ligne d’abord, sans compte, sans publicité"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "fr",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "CueLoop est-il un tracker d’habitudes ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pas par défaut. CueLoop est d’abord une app de rappels récurrents, centrée sur des signaux doux et ponctuels plutôt que sur des graphiques, des fils sociaux ou une planification lourde. Si vous aimez regarder en arrière, activez la Réflexion pour toucher Fait ou Non fait et voir un calendrier mensuel, puis les séries pour certains rappels seulement. Tout est facultatif et reste sur votre téléphone. Les signaux avec Activité gardent aussi un décompte discret de ce que vous avez fait — répétitions et secondes par exercice, avec un objectif hebdomadaire facultatif."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Peut-il me rappeler de boire de l’eau, de corriger ma posture ou de faire des pauses visuelles ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Créez une boucle pour chaque habitude, réglez sa cadence et ses heures actives, et CueLoop vous rappelle avec un son doux, une légère vibration ou un flash d’écran. L’hydratation, la posture et les pauses 20-20-20 font partie des usages les plus courants."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoop fonctionne-t-il avec les montres Wear OS, Garmin ou Fitbit ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Sur une montre Wear OS (Pixel Watch, Galaxy Watch et autres), les signaux sont reflétés au poignet sous forme de notifications. Les montres Garmin, Fitbit, Amazfit et autres qui affichent les notifications du téléphone les reçoivent via leur propre appli : activez « Envoyer les signaux à ma montre » dans CueLoop et autorisez CueLoop dans les réglages de notifications de cette appli. Aucune appli à installer sur la montre."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoop peut-il proposer un petit exercice ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Activez Activité pour un signal et il affiche un court exercice avec image à chaque déclenchement — squats, pompes, fentes, montées sur pointes, gainage, chaise contre le mur ou marche sur place, sur six niveaux d’effort de Doux à Athlétique, un par signal à tour de rôle. Touchez Terminé, Changer, Passer ou Plus tard. Terminé est enregistré, et Réflexion affiche les totaux par semaine, mois et année pour chaque exercice. Essayez-le pendant votre semaine de bienvenue de 7 jours ou lors de votre Weekly Free Day ; avec CueLoop Pro, tous les jours. Pensé pour bouger entre deux moments assis, pas pour la salle de sport."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Les rappels arrivent-ils à l’heure ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "CueLoop utilise les alarmes exactes Android et un service de premier plan pour rester proche de l’horaire sans dériver. Certains appareils exigent d’autoriser les notifications, la permission d’alarme exacte (Android 12+) ou l’exclusion de l’optimisation batterie — CueLoop vous mène directement à ces réglages."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoop nécessite-t-il un compte ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. CueLoop est conçu hors ligne d’abord. Ses fonctions de rappel ne nécessitent ni création de compte ni synchronisation cloud, et ses statistiques d’utilisation respectueuses de la vie privée ne sont jamais liées à votre nom, votre e-mail ou le contenu de vos rappels."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CueLoop fonctionne-t-il par abonnement ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. CueLoop commence par 7 jours d’accès complet, puis reste gratuit avec un signal actif et un Weekly Free Day qui débloque tout. Un déblocage unique de CueLoop Pro ajoute plusieurs signaux à la fois, les cartes d’exercice quotidiennes, tous les sons et votre propre audio."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Puis-je l’utiliser comme Pomodoro plus doux ou minuteur d’intervalle ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Définissez une cadence focus/pause et CueLoop vous signale la transition avec un rappel doux au lieu de vous bloquer ou de déclencher une alarme agressive — une alternative plus calme aux minuteurs de productivité stricts."
-      }
-    }
   ]
 }
 </script>
@@ -369,8 +302,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/remotemic/">RemoteMic</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/cue-loop/app.js"></script>
